@@ -1,0 +1,27 @@
+{
+    "group_name": "college friends DVCOE",
+    "members": [
+        "sayali",
+        "priti",
+        "rutuja"
+    ],
+    "expenses": [
+        {
+            "id": 1,
+            "description": "lunch",
+            "amount": 90000,
+            "category": "Food",
+            "payer": "sayali",
+            "participants": [
+                "priti",
+                "rutuja"
+            ],
+            "shares": {
+                "priti": 45000,
+                "rutuja": 45000
+            },
+            "method": 1,
+            "date": "18-12-2026 23:11"
+        }
+    ]
+}
