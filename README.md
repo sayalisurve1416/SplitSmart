@@ -159,7 +159,7 @@ The application can be tested using the following scenarios:
 
 ## 👩‍💻 Author
 
-**Your Name**
+**Sayali Surve**
 
 B.Tech Information Technology Student
 
